@@ -1,2 +1,29 @@
-# tryhackme-writeups
-Blue team writeups from TryHackMe challenges
+# TryHackMe Writeups
+
+Writeups of blue team challenges I've solved on [TryHackMe](https://tryhackme.com), written as investigations: what I looked at, why, and what it told me.
+
+Answers are redacted. Flags, passwords and other values that would solve a challenge directly are replaced with `[REDACTED]` in the text and covered on screenshots, so the writeups show the methodology, not the solutions.
+
+## Writeups
+
+| Writeup | Difficulty | Category | Tools |
+|---|---|---|---|
+
+<details>
+<summary>Categories</summary>
+
+- **Incident Response** – a full investigation of an attack, covering three or more of the areas below
+- **Endpoint Forensics** – host artifacts: event logs, Sysmon, registry, file system
+- **Network Forensics** – packet captures and network traffic
+- **Log Analysis** – searching and correlating logs, in a SIEM or in raw log files
+- **Phishing Analysis** – emails, headers, attachments and links
+- **Threat Intelligence** – IOCs, threat intel platforms, attribution
+- **Detection Engineering** – writing and tuning detection rules
+- **OSINT** – open-source research
+- **Password Cracking** – identifying and cracking hashes
+
+</details>
+
+---
+
+By Przemyslaw Babij ([@n1cebot](https://github.com/n1cebot))
