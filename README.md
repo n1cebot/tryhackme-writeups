@@ -12,15 +12,14 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 <details>
 <summary>Categories</summary>
 
-- **Incident Response** – a full investigation of an attack, covering three or more of the areas below
-- **Endpoint Forensics** – host artifacts: event logs, Sysmon, registry, file system
-- **Network Forensics** – packet captures and network traffic
-- **Log Analysis** – searching and correlating logs, in a SIEM or in raw log files
-- **Phishing Analysis** – emails, headers, attachments and links
-- **Threat Intelligence** – IOCs, threat intel platforms, attribution
-- **Detection Engineering** – writing and tuning detection rules
-- **OSINT** – open-source research
-- **Password Cracking** – identifying and cracking hashes
+- **Incident Response**: a full investigation of an attack, covering three or more of the areas below
+- **Endpoint Forensics**: host artifacts such as event logs, Sysmon, the registry and the file system
+- **Network Forensics**: packet captures and network traffic
+- **Log Analysis**: searching and correlating logs, in a SIEM or in raw log files
+- **Phishing Analysis**: emails, headers, attachments and links
+- **Threat Intelligence**: IOCs, threat intel platforms, attribution
+- **Detection Engineering**: writing and tuning detection rules
+- **OSINT**: open-source research
 
 </details>
 
