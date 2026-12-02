@@ -25,42 +25,44 @@ The whole room is one incident on one Windows host. I wanted to follow the full 
 
 ## Questions
 
+## Questions
+
 - **Q1.** What is the SHA256 hash of the `capture.pcapng` file?
 - **Q2.** What is the SHA256 hash of the `sysmon.evtx` file?
 - **Q3.** What is the SHA256 hash of the `windows.evtx` file?
 - **Q4.** The user of this machine was compromised by a malicious document. What is the file name of the document?
-- **Q5.** What is the name of the compromised user and machine? (*Format: username-machine name*)
+- **Q5.** What is the name of the compromised user and machine?
 - **Q6.** What is the PID of the Microsoft Word process that opened the malicious document?
 - **Q7.** Based on Sysmon logs, what is the IPv4 address resolved by the malicious domain used in the previous question?
 - **Q8.** What is the base64 encoded string in the malicious payload executed by the document?
 - **Q9.** What is the CVE number of the exploit used by the attacker to achieve a remote code execution?
 - **Q10.** The malicious execution of the payload wrote a file on the system. What is the full target path of the payload?
-- **Q11.** The implanted payload executes once the user logs into the machine. What is the executed command upon a successful login of the compromised user? (*Format: Remove the double quotes from the log.*)
+- **Q11.** The implanted payload executes once the user logs into the machine. What is the executed command upon a successful login of the compromised user?
 - **Q12.** Based on Sysmon logs, what is the SHA256 hash of the malicious binary downloaded for stage 2 execution?
-- **Q13.** The stage 2 payload downloaded establishes a connection to a c2 server. What is the domain and port used by the attacker? (*Format: domain:port*)
+- **Q13.** The stage 2 payload downloaded establishes a connection to a c2 server. What is the domain and port used by the attacker?
 - **Q14.** What is the URL of the malicious payload embedded in the document?
 - **Q15.** What is the encoding used by the attacker on the c2 connection?
 - **Q16.** The malicious c2 binary sends a payload using a parameter that contains the executed command results. What is the parameter used by the binary?
 - **Q17.** The malicious c2 binary connects to a specific URL to get the command to be executed. What is the URL used by the binary?
 - **Q18.** What is the HTTP method used by the binary?
-- **Q19.** Based on the user agent, what programming language was used by the attacker to compile the binary? (*Format: Answer in lowercase*)
+- **Q19.** Based on the user agent, what programming language was used by the attacker to compile the binary?
 - **Q20.** The attacker was able to discover a sensitive file inside the machine of the user. What is the password discovered on the aforementioned file?
 - **Q21.** The attacker then enumerated the list of listening ports inside the machine. What is the listening port that could provide a remote shell inside the machine?
-- **Q22.** The attacker then established a reverse socks proxy to access the internal services hosted inside the machine. What is the command executed by the attacker to establish the connection? (*Format: Remove the double quotes from the log.*)
+- **Q22.** The attacker then established a reverse socks proxy to access the internal services hosted inside the machine. What is the command executed by the attacker to establish the connection?
 - **Q23.** What is the SHA256 hash of the binary used by the attacker to establish the reverse socks proxy connection?
-- **Q24.** What is the name of the tool used by the attacker based on the SHA256 hash? Provide the answer in lowercase.
-- **Q25.** The attacker then used the harvested credentials from the machine. Based on the succeeding process after the execution of the socks proxy, what service did the attacker use to authenticate? (*Format: Answer in lowercase*)
-- **Q26.** After discovering the privileges of the current user, the attacker then downloaded another binary to be used for privilege escalation. What is the name and the SHA256 hash of the binary? (*Format: binary name,SHA256 hash*)
-- **Q27.** Based on the SHA256 hash of the binary, what is the name of the tool used? (*Format: Answer in lowercase*)
+- **Q24.** What is the name of the tool used by the attacker based on the SHA256 hash?
+- **Q25.** The attacker then used the harvested credentials from the machine. Based on the succeeding process after the execution of the socks proxy, what service did the attacker use to authenticate?
+- **Q26.** After discovering the privileges of the current user, the attacker then downloaded another binary to be used for privilege escalation. What is the name and the SHA256 hash of the binary?
+- **Q27.** Based on the SHA256 hash of the binary, what is the name of the tool used?
 - **Q28.** The tool exploits a specific privilege owned by the user. What is the name of the privilege?
 - **Q29.** Then, the attacker executed the tool with another binary to establish a c2 connection. What is the name of the binary?
 - **Q30.** The binary connects to a different port from the first c2 connection. What is the port used?
-- **Q31.** Upon achieving SYSTEM access, the attacker then created two users. What are the account names? (*Format: Answer in alphabetical order - comma delimited*)
+- **Q31.** Upon achieving SYSTEM access, the attacker then created two users. What are the account names?
 - **Q32.** Prior to the successful creation of the accounts, the attacker executed commands that failed in the creation attempt. What is the missing option that made the attempt fail?
 - **Q33.** Based on windows event logs, the accounts were successfully created. What is the event ID that indicates the account creation activity?
 - **Q34.** The attacker added one of the accounts in the local administrator's group. What is the command used by the attacker?
 - **Q35.** Based on windows event logs, the account was successfully added to a sensitive group. What is the event ID that indicates the addition to a sensitive local group?
-- **Q36.** After the account creation, the attacker executed a technique to establish persistent administrative access. What is the command executed by the attacker to achieve this? (*Format: Remove the double quotes from the log.*)
+- **Q36.** After the account creation, the attacker executed a technique to establish persistent administrative access. What is the command executed by the attacker to achieve this?
 
 ## Artefacts
 
