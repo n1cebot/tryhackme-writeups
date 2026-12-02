@@ -8,6 +8,7 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 
 | Writeup | Difficulty | Category | Tools |
 |---|---|---|---|
+| [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 
 <details>
 <summary>Categories</summary>
