@@ -10,6 +10,7 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 |---|---|---|---|
 | [Tempest](tempest/) | Medium | Incident Response | Timeline Explorer, Wireshark, Brim, EvtxECmd |
 | [Boogeyman 1](boogeyman-1/) | Medium | Incident Response | jq, Wireshark, tshark, lnkparse |
+| [Boogeyman 2](boogeyman-2/) | Medium | Phishing Analysis, Endpoint Forensics | Volatility 3, olevba, strings |
 | [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 
 <details>
