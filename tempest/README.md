@@ -6,7 +6,7 @@
 - **OS:** Windows
 - **Room:** [Tempest](https://tryhackme.com/room/tempestincident)
 - **Category:** Incident Response
-- **Tools:** EvtxECmd, Timeline Explorer, Wireshark, Brim, CyberChef
+- **Tools:** Timeline Explorer, Wireshark, Brim, EvtxECmd
 
 ## Scenario
 
