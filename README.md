@@ -9,6 +9,7 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 | Writeup | Difficulty | Category | Tools |
 |---|---|---|---|
 | [Tempest](tempest/) | Medium | Incident Response | EvtxECmd, Timeline Explorer, Wireshark, Brim, CyberChef |
+| [Boogeyman 1](boogeyman-1/) | Medium | Incident Response | jq, Wireshark, tshark, lnkparse |
 | [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 
 <details>
