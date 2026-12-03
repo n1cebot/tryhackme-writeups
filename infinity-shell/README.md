@@ -1,12 +1,12 @@
 # Infinity Shell | TryHackMe Writeup
 
-- Author: [n1cebot](https://github.com/n1cebot)
-- Platform: TryHackMe
-- Difficulty: Easy
-- OS: Linux
-- Room: [Infinity Shell](https://tryhackme.com/room/hfb1infinityshell)
-- Category: Endpoint Forensics, Log Analysis
-- Tools: grep, CyberChef
+- **Author:** [n1cebot](https://github.com/n1cebot)
+- **Platform:** TryHackMe
+- **Difficulty:** Easy
+- **OS:** Linux
+- **Room:** [Infinity Shell](https://tryhackme.com/room/hfb1infinityshell)
+- **Category:** Endpoint Forensics, Log Analysis
+- **Tools:** grep, CyberChef
 
 ## Scenario
 
