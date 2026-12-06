@@ -12,6 +12,7 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 | [Boogeyman 1](boogeyman-1/) | Medium | Incident Response | jq, Wireshark, tshark, lnkparse |
 | [Boogeyman 2](boogeyman-2/) | Medium | Phishing Analysis, Endpoint Forensics | Volatility 3, olevba, strings |
 | [Boogeyman 3](boogeyman-3/) | Medium | Log Analysis | Kibana, Sysmon |
+| [Carnage](carnage/) | Medium | Network Forensics | Wireshark |
 | [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 
 <details>
