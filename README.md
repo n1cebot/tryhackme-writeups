@@ -6,14 +6,16 @@ Answers are redacted. Flags, passwords and other values that would solve a chall
 
 ## Writeups
 
+If you only have time for one, start with [Tempest](tempest/): a full investigation of an attack, from initial access to the attacker's actions on the host.
+
 | Writeup | Difficulty | Category | Tools |
 |---|---|---|---|
-| [Tempest](tempest/) | Medium | Incident Response | Timeline Explorer, Wireshark, Brim, EvtxECmd |
 | [Benign](benign/) | Medium | Log Analysis | Splunk |
 | [Boogeyman 1](boogeyman-1/) | Medium | Incident Response | jq, Wireshark, tshark, lnkparse |
 | [Boogeyman 2](boogeyman-2/) | Medium | Phishing Analysis, Endpoint Forensics | Volatility 3, olevba, strings |
 | [Boogeyman 3](boogeyman-3/) | Medium | Log Analysis | Kibana, Sysmon |
 | [Carnage](carnage/) | Medium | Network Forensics | Wireshark |
+| [Tempest](tempest/) | Medium | Incident Response | Timeline Explorer, Wireshark, Brim, EvtxECmd |
 | [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 
 <details>
