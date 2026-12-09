@@ -17,6 +17,7 @@ If you only have time for one, start with [Tempest](tempest/): a full investigat
 | [Carnage](carnage/) | Medium | Network Forensics | Wireshark |
 | [Tempest](tempest/) | Medium | Incident Response | Timeline Explorer, Wireshark, Brim, EvtxECmd |
 | [Warzone 1](warzone-1/) | Medium | Network Forensics, Threat Intelligence | Wireshark, Brim, VirusTotal |
+| [Warzone 2](warzone-2/) | Medium | Network Forensics, Threat Intelligence | Brim, Wireshark, VirusTotal |
 | [Infinity Shell](infinity-shell/) | Easy | Endpoint Forensics, Log Analysis | grep, CyberChef |
 | [Summit](summit/) | Easy | Detection Engineering | Malware Sandbox, Sigma |
 
