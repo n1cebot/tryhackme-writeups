@@ -15,6 +15,7 @@ If you only have time for one, start with [Tempest](tempest/): a full investigat
 | [Boogeyman 2](boogeyman-2/) | Medium | Phishing Analysis, Endpoint Forensics | Volatility 3, olevba, strings |
 | [Boogeyman 3](boogeyman-3/) | Medium | Log Analysis | Kibana, Sysmon |
 | [Carnage](carnage/) | Medium | Network Forensics | Wireshark |
+| [Investigating with Splunk](investigating-with-splunk/) | Medium | Log Analysis | Splunk, CyberChef |
 | [Tempest](tempest/) | Medium | Incident Response | Timeline Explorer, Wireshark, Brim, EvtxECmd |
 | [Warzone 1](warzone-1/) | Medium | Network Forensics, Threat Intelligence | Wireshark, Brim, VirusTotal |
 | [Warzone 2](warzone-2/) | Medium | Network Forensics, Threat Intelligence | Brim, Wireshark, VirusTotal |
