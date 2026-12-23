@@ -3,7 +3,6 @@
 - **Author:** [n1cebot](https://github.com/n1cebot)
 - **Platform:** TryHackMe
 - **Difficulty:** Easy
-- **OS:** Linux
 - **Room:** [Snapped Phish-ing Line](https://tryhackme.com/room/snappedphishingline)
 - **Category:** Phishing Analysis
 - **Tools:** VirusTotal, CyberChef
@@ -205,7 +204,7 @@ Thunderbird shows 06:01 for the emails, but the quote email's subject says 10:01
 - **2020-06-29 10:01** - five phishing emails from the same "Group Marketing Online" address reach SwiftSpend: one quote email and four Direct Credit Advice emails with an HTML attachment.
 - **2020-06-29 10:01** - credentials of all four Direct Credit Advice recipients end up in `log.txt` from 64.62.197.80, one account twice.
 
-## Lessons learned
+## Lessons Learned
 
 - An HTML attachment can be dangerous even without any JavaScript. A single `<meta refresh>` tag is enough to send someone to a phishing page, so it's worth opening the file in a text editor first and checking where it points.
 - A "403 Forbidden" page doesn't always mean a script is blocked. A phishing script can fake that error for GET requests and still work for POST from the login form, so it's better to check the code than to trust the error page.

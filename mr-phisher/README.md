@@ -3,7 +3,6 @@
 - **Author:** [n1cebot](https://github.com/n1cebot)
 - **Platform:** TryHackMe
 - **Difficulty:** Easy
-- **OS:** Linux
 - **Room:** [Mr. Phisher](https://tryhackme.com/room/mrphisher)
 - **Category:** Phishing Analysis
 - **Tools:** LibreOffice Writer, Python

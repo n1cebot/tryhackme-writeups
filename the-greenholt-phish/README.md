@@ -3,7 +3,6 @@
 - **Author:** [n1cebot](https://github.com/n1cebot)
 - **Platform:** TryHackMe
 - **Difficulty:** Easy
-- **OS:** N/A (email sample)
 - **Room:** [The Greenholt Phish](https://tryhackme.com/room/phishingemails5fgjlzxc)
 - **Category:** Phishing Analysis
 - **Tools:** Thunderbird, VirusTotal, who.is, dmarcian
