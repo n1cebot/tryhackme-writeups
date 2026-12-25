@@ -25,6 +25,7 @@ If you only have time for one, start with [Tempest](tempest/): a full investigat
 | [Mr. Phisher](mr-phisher/) | Easy | Phishing Analysis | LibreOffice Writer, Python |
 | [Phishing Books](phishing-books/) | Easy | Phishing Analysis, Threat Intelligence | CyberChef, Firefox DevTools, MITRE ATT&CK |
 | [Snapped Phish-ing Line](snapped-phishing-line/) | Easy | Phishing Analysis | VirusTotal, CyberChef |
+| [Stolen Mount](stolen-mount/) | Easy | Network Forensics | Wireshark, CrackStation |
 | [Summit](summit/) | Easy | Detection Engineering | Malware Sandbox, Sigma |
 | [The Greenholt Phish](the-greenholt-phish/) | Easy | Phishing Analysis | Thunderbird, VirusTotal, who.is, dmarcian |
 
