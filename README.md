@@ -24,6 +24,7 @@ If you only have time for one, start with [Tempest](tempest/): a full investigat
 | [Investigating Windows](investigating-windows/) | Easy | Endpoint Forensics, Log Analysis | PowerShell, Event Viewer, Task Scheduler |
 | [Mr. Phisher](mr-phisher/) | Easy | Phishing Analysis | LibreOffice Writer, Python |
 | [Phishing Books](phishing-books/) | Easy | Phishing Analysis, Threat Intelligence | CyberChef, Firefox DevTools, MITRE ATT&CK |
+| [Shadow Trace](shadow-trace/) | Easy | Endpoint Forensics | PEStudio, CyberChef |
 | [Snapped Phish-ing Line](snapped-phishing-line/) | Easy | Phishing Analysis | VirusTotal, CyberChef |
 | [Stolen Mount](stolen-mount/) | Easy | Network Forensics | Wireshark, CrackStation |
 | [Summit](summit/) | Easy | Detection Engineering | Malware Sandbox, Sigma |
